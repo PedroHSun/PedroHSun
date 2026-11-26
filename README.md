@@ -42,3 +42,9 @@
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroHSun&layout=compact&custom_title=Tecnologias&langs_count=9&locale=pt-br&bg_color=000000&title_color=39FF14&text_color=FFFFFF&border_color=8A2BE2" 
   />
 </p>
+
+## 🚀 `PROJECTS` — Em Construção
+
+<div align="center">
+  <img src="./projects-loading.svg" alt="Novos projetos estão sendo feitos..." />
+</div>
