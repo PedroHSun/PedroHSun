@@ -43,7 +43,7 @@
   />
 </p>
 
-## 🚀 `PROJECTS` — Em Construção
+## 🚀 `PROJETOS` — Em Construção
 
 <div align="center">
   <img src="./projects-loading.svg" alt="Novos projetos estão sendo feitos..." />
