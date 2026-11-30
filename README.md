@@ -36,12 +36,19 @@
 
 </div>
 
-<img 
-    alt="Tecnologias mais usadas" 
-    height="195" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroHSun&layout=compact&custom_title=Tecnologias&langs_count=9&locale=pt-br&bg_color=000000&title_color=39FF14&text_color=FFFFFF&border_color=8A2BE2" 
-  />
-</p>
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=39FF14)
+![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css&logoColor=8A2BE2)
+![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=39FF14)
+![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=8A2BE2)
+<br/>
+![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=39FF14)
+![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=8A2BE2)
+![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=39FF14)
+![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=8A2BE2)
+
+</div>
 
 ## 🚀 `PROJETOS` — Em Construção
 
